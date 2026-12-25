@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.minitoryhaku_svg.twa",
+        "sha256_cert_fingerprints": ["15:FF:E8:02:54:BF:56:AF:11:FC:28:63:2D:37:17:97:14:45:DD:D8:74:CF:CC:35:38:BF:D7:F6:0D:D2:58:6F"]
+      }
+    }]
